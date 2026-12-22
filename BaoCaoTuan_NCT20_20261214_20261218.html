@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Báo cáo kinh doanh tuần — Team NCT20 — 14/12/2026 – 18/12/2026</title>
+<meta name="description" content="Báo cáo kinh doanh tuần phòng NCT20 Chi nhánh Nguyễn Công Trứ">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f0ea;font-family:'Times New Roman',Times,serif;color:#1f2933;padding:20px}
+.rpt{max-width:1100px;margin:0 auto;background:white;border:1px solid #d6d3c8;border-radius:12px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.06)}
+.hdr{padding:24px 28px;border-bottom:4px solid #0C447C;background:#fff}
+.hdr-top{display:flex;justify-content:space-between;gap:16px}
+.tag{font-size:12px;color:#378ADD;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+h1{font-size:28px;margin:8px 0 4px;color:#111827}h1 span{color:#0C447C}
+.sub,.right{font-size:13px;color:#5f6368;line-height:1.7}.right{text-align:right}
+.pad{padding:0 28px 28px}
+.sec{font-size:12px;font-weight:800;color:#6b7280;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid #ddd8ca;margin:24px 0 12px;padding-bottom:6px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.kpi,.mkt{background:#f4f2ec;border-radius:10px;padding:14px 16px}
+.mkt{border-left:4px solid #0C447C}
+.lbl{font-size:12px;color:#6b7280;margin-bottom:5px}
+.val{font-size:24px;font-weight:800;color:#111827}.mkt .val{color:#0C447C}
+.subval{font-size:12px;margin-top:6px;color:#6b7280}
+.pos{color:#138a61}.neg{color:#c2410c}
+.warn{background:#fff7ed;border:1px solid #fed7aa;color:#7c2d12;border-radius:10px;padding:12px 14px;margin:16px 0;font-size:13px}
+.warn ul{margin:6px 0 0 18px;padding:0}
+.chartbox{height:310px;position:relative;margin-bottom:16px}
+.tbl-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:#f4f2ec;color:#4b5563;text-align:right;padding:8px;border-bottom:2px solid #d6d3c8;white-space:nowrap}
+th.l,td.l{text-align:left}td{padding:8px;border-bottom:1px solid #eee;text-align:right;white-space:nowrap}
+td.n{text-align:left;font-weight:600}tr.total td{font-weight:800;background:#f4f2ec;border-top:2px solid #d6d3c8}
+.notes{display:flex;flex-direction:column;gap:10px}
+.note-card{border:1px solid #d6d3c8;border-radius:10px;overflow:hidden}
+.note-h{display:flex;justify-content:space-between;align-items:center;background:#f8f7f3;padding:12px 14px;cursor:pointer}
+.note-name{font-weight:800}.rank{font-size:11px;background:#e6f1fb;color:#0C447C;border-radius:999px;padding:3px 8px;margin-left:8px}
+.note-body{display:block;border-top:1px solid #eee;padding:14px}
+.note-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.note-lbl{font-size:11px;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.pro{color:#0f766e}.con{color:#c2410c}.plan{color:#185fa5}
+ul.bul{margin:0;padding-left:18px;line-height:1.55}
+.growth-summary{background:#f4f2ec;border-left:4px solid #0C447C;border-radius:10px;padding:12px 16px;font-size:13.5px;line-height:1.6;margin-bottom:14px}
+.growth-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.growth-card{border:1px solid #d6d3c8;border-radius:10px;padding:14px 16px;background:#fff}
+.growth-hdr{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.growth-name{font-weight:800;font-size:14.5px;color:#111827}
+.growth-metrics{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#4b5563;background:#f8f7f3;padding:7px 10px;border-radius:8px;margin-bottom:10px}
+.g-badge{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.badge-pos{background:#e6f6ef;color:#0f766e}
+.badge-neg{background:#feeceb;color:#c2410c}
+.badge-warn{background:#fef3c7;color:#92400e}
+.badge-neu{background:#e5e7eb;color:#4b5563}
+.growth-card ul.bul{font-size:13px;color:#374151}
+.growth-card ul.bul li{margin-bottom:4px}
+.src{font-size:12px;color:#64748b}
+.footer{background:#f4f2ec;color:#6b7280;font-size:12px;padding:14px 28px;border-top:1px solid #d6d3c8}
+@media(max-width:800px){.grid4,.grid3,.grid2,.note-cols,.growth-grid{grid-template-columns:1fr}.hdr-top{flex-direction:column}.right{text-align:left}}
+</style>
+</head>
+<body>
+<div class="rpt">
+  <div class="hdr">
+    <div class="hdr-top">
+      <div>
+        <div class="tag">Chi nhánh Nguyễn Công Trứ · Team NCT20</div>
+        <h1>Báo cáo kinh doanh <span>tuần</span></h1>
+        <div class="sub">14/12/2026 – 18/12/2026 · Lũy kế chu kỳ: 2026-12 (20/11/2026 → 18/12/2026)</div>
+      </div>
+      <div class="right"><b>Lập ngày</b> 18/12/2026<br>Team NCT20 · 6 nhân sự trong mapping</div>
+    </div>
+  </div>
+  <div class="pad">
+    
+    <div class="sec">Tổng quan tuần</div>
+    <div class="grid4">
+      <div class="kpi"><div class="lbl">GTGD tuần này</div><div class="val">32.2 tỷ</div><div class="subval pos">▲ 29% so tuần trước</div></div>
+      <div class="kpi"><div class="lbl">Phí net tuần này</div><div class="val">57.4 tr</div><div class="subval pos">▲ 25% so tuần trước</div></div>
+      <div class="kpi"><div class="lbl">GTGD lũy kế tháng</div><div class="val">107.6 tỷ</div><div class="subval">Phí LK: 188.4 tr</div></div>
+      <div class="kpi"><div class="lbl">Mở tài khoản tuần</div><div class="val">1 TK</div><div class="subval">1 NVMG có TK mới · <span class="neg">5 NVMG ≥3T chưa mở</span></div></div>
+    </div>
+    <div class="sec">Thị phần</div>
+    <div class="grid3">
+      <div class="mkt"><div class="lbl">Thị phần tuần</div><div class="val">0.02%</div><div class="subval">GTGD: 32.2 tỷ</div></div>
+      <div class="mkt"><div class="lbl">Thị phần tháng</div><div class="val">0.02%</div><div class="subval">GTGD LK: 107.6 tỷ</div></div>
+      <div class="mkt"><div class="lbl">Thị phần năm 2026</div><div class="val">0.02%</div><div class="subval">Từ 20/12/2025 · YTD: 1,822.4 tỷ</div></div>
+    </div>
+    <div class="sec">GTGD theo NVMG</div>
+    <div class="chartbox"><canvas id="cGTGD"></canvas></div>
+    <div class="sec">Phí net theo NVMG</div>
+    <div class="chartbox"><canvas id="cPhiNet"></canvas></div>
+    <div class="sec">Chi tiết theo NVMG</div>
+    <div class="tbl-wrap"><table>
+      <thead><tr>
+        <th class="l">Mã</th><th class="l">Họ tên</th>
+        <th>GTGD tuần này</th><th>+/–</th><th>Phí net tuần</th>
+        <th>GTGD lũy kế</th><th>Phí net LK</th><th>GTGD YTD</th>
+      </tr></thead>
+      <tbody id="tbody-main"></tbody>
+    </table></div>
+    <div class="sec">Nhận xét tăng trưởng / giảm tăng trưởng từng thành viên chính thức</div>
+    <div class='growth-summary'>Trong <b>6 thành viên chính thức</b>, tuần này ghi nhận <b class='pos'>3 thành viên tăng trưởng GTGD</b> và <b class='neg'>3 thành viên giảm GTGD</b> so với tuần trước (về Phí Net: <b class='pos'>3 tăng</b> / <b class='neg'>3 giảm</b>). Dẫn đầu đà tăng trưởng là <b>NGUYỄN LÊ HUỲNH NHƯ</b> (<span class='pos'>+134.6%</span> GTGD, +7.16 tỷ). Giảm sâu nhất là <b>TRẦN THỊ TÔ NI</b> (<span class='neg'>-37.0%</span> GTGD, -2.93 tỷ). <br><b>Tổng hợp cảnh báo 3 tuần gần nhất:</b> Mở TK (≥3 tuần chưa mở): <b class='neg'>5/6</b> | TK Active giảm 3 tuần: <b>0/6</b> | NAV rút ròng mạnh / không nộp (30/11/2026 - 22/12/2026): <b class='neg'>2/6</b> | GTGD giảm 3 tuần: <b class='neg'>2/6</b>.</div><div class='tbl-wrap' style='margin-bottom:16px'><table><thead><tr><th class='l'>Mã</th><th class='l'>Họ tên</th><th class='l'>Mở TK (3 tuần)</th><th class='l'>TK Active (3 tuần)</th><th class='l'>NAV Nộp/rút (30/11/2026 - 22/12/2026)</th><th class='l'>GTGD (3 tuần)</th></tr></thead><tbody><tr><td class='l'>1193</td><td class='n'>PHẠM THÀNH DANH</td><td class='l'><span class='g-badge badge-neg'>⚠️ 0 TK (từ 27/11/2026)</span></td><td class='l'><span class='g-badge badge-neu'>45 → 44 → 45 TK</span></td><td class='l'><span class='g-badge badge-neg'>⚠️ -2.40 tỷ · 3T rút ròng</span></td><td class='l'><span class='g-badge badge-neu'>7.92 → 8.08 → 11.46 tỷ</span></td></tr><tr><td class='l'>1988</td><td class='n'>TRẦN ĐỨC MẠNH</td><td class='l'><span class='g-badge badge-neg'>⚠️ 0 TK (từ 21/09/2026)</span></td><td class='l'><span class='g-badge badge-neu'>6 → 6 → 7 TK</span></td><td class='l'><span class='g-badge badge-pos'>✅ +688.0 triệu</span></td><td class='l'><span class='g-badge badge-neg'>⚠️ Giảm 3T (1.78 → 1.03 → 0.97 tỷ)</span></td></tr><tr><td class='l'>2342</td><td class='n'>TRẦN THỊ TÔ NI</td><td class='l'><span class='g-badge badge-neg'>⚠️ 0 TK (từ 16/08/2026)</span></td><td class='l'><span class='g-badge badge-neu'>13 → 17 → 22 TK</span></td><td class='l'><span class='g-badge badge-pos'>✅ +1.63 tỷ</span></td><td class='l'><span class='g-badge badge-neg'>⚠️ Giảm 3T (9.75 → 7.91 → 4.98 tỷ)</span></td></tr><tr><td class='l'>2581</td><td class='n'>NGUYỄN LÊ HUỲNH NHƯ</td><td class='l'><span class='g-badge badge-neg'>⚠️ 0 TK (từ 07/08/2026)</span></td><td class='l'><span class='g-badge badge-neu'>15 → 12 → 12 TK</span></td><td class='l'><span class='g-badge badge-neg'>⚠️ -3.89 tỷ</span></td><td class='l'><span class='g-badge badge-neu'>3.07 → 5.32 → 12.48 tỷ</span></td></tr><tr><td class='l'>3117</td><td class='n'>LÊ NAM SƠN</td><td class='l'><span class='g-badge badge-pos'>✅ 1 TK (14/12/2026)</span></td><td class='l'><span class='g-badge badge-neu'>3 → 5 → 4 TK</span></td><td class='l'><span class='g-badge badge-pos'>✅ +156.2 triệu</span></td><td class='l'><span class='g-badge badge-neu'>0.79 → 0.61 → 0.86 tỷ</span></td></tr><tr><td class='l'>3258</td><td class='n'>NGUYỄN THANH VŨ</td><td class='l'><span class='g-badge badge-neg'>⚠️ 0 TK (từ 04/11/2026)</span></td><td class='l'><span class='g-badge badge-neu'>11 → 25 → 22 TK</span></td><td class='l'><span class='g-badge badge-pos'>✅ +495.6 triệu</span></td><td class='l'><span class='g-badge badge-neu'>1.13 → 2.09 → 1.45 tỷ</span></td></tr></tbody></table></div><div class='growth-grid'><div class='growth-card'>  <div class='growth-hdr'>    <div><span class='growth-name'>NGUYỄN LÊ HUỲNH NHƯ</span>    <span class='rank'>AE 2581</span></div>    <div style='display:flex;gap:6px;align-items:center'><span class='g-badge badge-warn'>⚠️ 2 cảnh báo</span><span class='g-badge badge-pos'>Tăng trưởng bứt phá</span></div>  </div>  <div class='growth-metrics'>    <span>GTGD tuần: <b>12.48 tỷ</b> (<b class='pos'>▲ 134.6%</b>)</span>    <span>Phí Net tuần: <b>27.5 triệu</b> (<b class='pos'>▲ 132.0%</b>)</span>    <span>NAV 3T: <b class='neg'>-3.89 tỷ</b></span>  </div>  <ul class='bul'><li><b>GTGD &amp; Phí Net:</b> GTGD tuần đạt <b>12.48 tỷ</b> (<span class='pos'>▲ 134.6%</span>, tăng 7.16 tỷ so với mức 5.32 tỷ tuần trước); Phí Net đạt <b>27.5 triệu</b> (<span class='pos'>▲ 132.0%</span>, tăng 15.6 triệu so với 11.8 triệu). Chuỗi 3 tuần: 30/11-04/12: 3.07 tỷ → 07/12-11/12: 5.32 tỷ → 14/12-18/12: 12.48 tỷ (không thuộc diện giảm 3 tuần).</li><li><b>Đóng góp &amp; Hiệu quả phí:</b> Chiếm <b>38.8%</b> GTGD và <b>47.9%</b> Phí Net toàn team trong tuần; lũy kế tháng đạt <b>24.23 tỷ</b> GTGD (22.5% toàn team) và <b>53.2 triệu</b> Phí Net. Biên phí ròng tuần đạt <b>0.220%</b> (tuần trước: 0.223%).</li><li><b>TK Active:</b> Tuần này có <b>12 TK</b> giao dịch (TK lớn nhất chiếm <b>90.3%</b> GTGD — tập trung cao). Chuỗi 3 tuần: 30/11-04/12: 15 → 07/12-11/12: 12 → 14/12-18/12: 12 TK (thấp hơn 2 tuần trước nhưng không giảm 3 tuần liên tiếp).</li><li><b>Mở TK mới:</b> Tuần này <b>0 TK</b>, 3 tuần gần nhất <b>0 TK</b> (YTD: 16 TK). <span class='neg'><b>[⚠️ Cảnh báo ≥3 tuần chưa mở TK mới</b> — lần mở gần nhất ngày <b>07/08/2026</b> (~133 ngày)].</span></li><li><b>NAV Nộp/Rút (30/11/2026 - 22/12/2026):</b> Nộp <b>2.50 tỷ</b> / Rút <b>6.39 tỷ</b> → <span class='neg'><b>[⚠️ Cảnh báo: Bị rút ròng mạnh -3.89 tỷ trong 3 tuần]</b></span>. Diễn biến tuần: 30/11-04/12: 2.02 tỷ | 07/12-11/12: -5.80 tỷ | 14/12-22/12 (lệch LK): -109.3 triệu. (Nộp lớn: Trần Xuân Trình (+200.0 triệu); Rút lớn: Nguyễn Quỳnh Anh (-4.30 tỷ)).</li></ul></div><div class='growth-card'>  <div class='growth-hdr'>    <div><span class='growth-name'>PHẠM THÀNH DANH</span>    <span class='rank'>AE 1193</span></div>    <div style='display:flex;gap:6px;align-items:center'><span class='g-badge badge-warn'>⚠️ 2 cảnh báo</span><span class='g-badge badge-pos'>Tăng trưởng bứt phá</span></div>  </div>  <div class='growth-metrics'>    <span>GTGD tuần: <b>11.46 tỷ</b> (<b class='pos'>▲ 41.9%</b>)</span>    <span>Phí Net tuần: <b>16.5 triệu</b> (<b class='pos'>▲ 2.7%</b>)</span>    <span>NAV 3T: <b class='neg'>-2.40 tỷ</b></span>  </div>  <ul class='bul'><li><b>GTGD &amp; Phí Net:</b> GTGD tuần đạt <b>11.46 tỷ</b> (<span class='pos'>▲ 41.9%</span>, tăng 3.39 tỷ so với mức 8.08 tỷ tuần trước); Phí Net đạt <b>16.5 triệu</b> (<span class='pos'>▲ 2.7%</span>, tăng 435 nghìn so với 16.1 triệu). Chuỗi 3 tuần: 30/11-04/12: 7.92 tỷ → 07/12-11/12: 8.08 tỷ → 14/12-18/12: 11.46 tỷ (không thuộc diện giảm 3 tuần).</li><li><b>Đóng góp &amp; Hiệu quả phí:</b> Chiếm <b>35.6%</b> GTGD và <b>28.8%</b> Phí Net toàn team trong tuần; lũy kế tháng đạt <b>45.72 tỷ</b> GTGD (42.5% toàn team) và <b>76.2 triệu</b> Phí Net. Biên phí ròng tuần đạt <b>0.144%</b> (tuần trước: 0.199%).</li><li><b>TK Active:</b> Tuần này có <b>45 TK</b> giao dịch (TK lớn nhất chiếm <b>34.8%</b> GTGD — phân bổ vừa phải). Chuỗi 3 tuần: 30/11-04/12: 45 → 07/12-11/12: 44 → 14/12-18/12: 45 TK.</li><li><b>Mở TK mới:</b> Tuần này <b>0 TK</b>, 3 tuần gần nhất <b>0 TK</b> (YTD: 96 TK). <span class='neg'><b>[⚠️ Cảnh báo ≥3 tuần chưa mở TK mới</b> — lần mở gần nhất ngày <b>27/11/2026</b> (~21 ngày)].</span></li><li><b>NAV Nộp/Rút (30/11/2026 - 22/12/2026):</b> Nộp <b>2.35 tỷ</b> / Rút <b>4.76 tỷ</b> → <span class='neg'><b>[⚠️ Cảnh báo: Rút ròng mạnh -2.40 tỷ và rút ròng cả 3 tuần liên tiếp]</b></span>. Diễn biến tuần: 30/11-04/12: -395.0 triệu | 07/12-11/12: -2.00 tỷ | 14/12-22/12 (lệch LK): -10.1 triệu. (Nộp lớn: TRƯƠNG TRIỀU CẨM (+450.0 triệu); Rút lớn: DƯƠNG THỊ NGÂN (-220.0 triệu)).</li></ul></div><div class='growth-card'>  <div class='growth-hdr'>    <div><span class='growth-name'>LÊ NAM SƠN</span>    <span class='rank'>AE 3117</span></div>    <div style='display:flex;gap:6px;align-items:center'><span class='g-badge badge-pos'>Không cảnh báo</span><span class='g-badge badge-pos'>Tăng trưởng bứt phá</span></div>  </div>  <div class='growth-metrics'>    <span>GTGD tuần: <b>860.2 triệu</b> (<b class='pos'>▲ 39.9%</b>)</span>    <span>Phí Net tuần: <b>1.1 triệu</b> (<b class='pos'>▲ 36.8%</b>)</span>    <span>NAV 3T: <b class='pos'>156.2 triệu</b></span>  </div>  <ul class='bul'><li><b>GTGD &amp; Phí Net:</b> GTGD tuần đạt <b>860.2 triệu</b> (<span class='pos'>▲ 39.9%</span>, tăng 245.5 triệu so với mức 614.7 triệu tuần trước); Phí Net đạt <b>1.1 triệu</b> (<span class='pos'>▲ 36.8%</span>, tăng 296 nghìn so với 805 nghìn). Chuỗi 3 tuần: 30/11-04/12: 0.79 tỷ → 07/12-11/12: 0.61 tỷ → 14/12-18/12: 0.86 tỷ (không thuộc diện giảm 3 tuần).</li><li><b>Đóng góp &amp; Hiệu quả phí:</b> Chiếm <b>2.7%</b> GTGD và <b>1.9%</b> Phí Net toàn team trong tuần; lũy kế tháng đạt <b>3.11 tỷ</b> GTGD (2.9% toàn team) và <b>4.0 triệu</b> Phí Net. Biên phí ròng tuần đạt <b>0.128%</b> (tuần trước: 0.131%).</li><li><b>TK Active:</b> Tuần này có <b>4 TK</b> giao dịch (TK lớn nhất chiếm <b>93.8%</b> GTGD — tập trung cao). Chuỗi 3 tuần: 30/11-04/12: 3 → 07/12-11/12: 5 → 14/12-18/12: 4 TK (quy mô TK active còn mỏng, cần mở rộng thêm KH giao dịch).</li><li><b>Mở TK mới:</b> <span class='pos'><b>Đạt</b></span> — tuần này mở <b>1 TK</b>: T70725 (Nghiêm Thanh Tín, 14/12); 3 tuần gần nhất: <b>1 TK</b>, YTD: 14 TK.</li><li><b>NAV Nộp/Rút (30/11/2026 - 22/12/2026):</b> Nộp <b>604.6 triệu</b> / Rút <b>448.5 triệu</b> → <span class='pos'><b>Nộp ròng dương (+156.2 triệu)</b></span>. Diễn biến tuần: 30/11-04/12: 197.7 triệu | 07/12-11/12: -124.5 triệu | 14/12-22/12 (lệch LK): 83.0 triệu. (Nộp lớn: NGUYỄN ĐÌNH TÀI (+135.0 triệu)).</li></ul></div><div class='growth-card'>  <div class='growth-hdr'>    <div><span class='growth-name'>TRẦN ĐỨC MẠNH</span>    <span class='rank'>AE 1988</span></div>    <div style='display:flex;gap:6px;align-items:center'><span class='g-badge badge-warn'>⚠️ 2 cảnh báo</span><span class='g-badge badge-neg'>Giảm tăng trưởng</span></div>  </div>  <div class='growth-metrics'>    <span>GTGD tuần: <b>969.9 triệu</b> (<b class='neg'>▼ 6.0%</b>)</span>    <span>Phí Net tuần: <b>2.1 triệu</b> (<b class='neg'>▼ 4.2%</b>)</span>    <span>NAV 3T: <b class='pos'>688.0 triệu</b></span>  </div>  <ul class='bul'><li><b>GTGD &amp; Phí Net:</b> GTGD tuần đạt <b>969.9 triệu</b> (<span class='neg'>▼ 6.0%</span>, giảm 61.5 triệu so với mức 1.03 tỷ tuần trước); Phí Net đạt <b>2.1 triệu</b> (<span class='neg'>▼ 4.2%</span>, giảm 92 nghìn so với 2.2 triệu). <span class='neg'><b>[⚠️ Cảnh báo GTGD giảm 3 tuần liên tiếp: 30/11-04/12: 1.78 tỷ → 07/12-11/12: 1.03 tỷ → 14/12-18/12: 0.97 tỷ, tổng giảm 45.5%]</b></span>.</li><li><b>Đóng góp &amp; Hiệu quả phí:</b> Chiếm <b>3.0%</b> GTGD và <b>3.7%</b> Phí Net toàn team trong tuần; lũy kế tháng đạt <b>3.90 tỷ</b> GTGD (3.6% toàn team) và <b>8.5 triệu</b> Phí Net. Biên phí ròng tuần đạt <b>0.217%</b> (tuần trước: 0.213%).</li><li><b>TK Active:</b> Tuần này có <b>7 TK</b> giao dịch (TK lớn nhất chiếm <b>49.5%</b> GTGD — phân bổ vừa phải). Chuỗi 3 tuần: 30/11-04/12: 6 → 07/12-11/12: 6 → 14/12-18/12: 7 TK (quy mô TK active còn mỏng, cần mở rộng thêm KH giao dịch).</li><li><b>Mở TK mới:</b> Tuần này <b>0 TK</b>, 3 tuần gần nhất <b>0 TK</b> (YTD: 14 TK). <span class='neg'><b>[⚠️ Cảnh báo ≥3 tuần chưa mở TK mới</b> — lần mở gần nhất ngày <b>21/09/2026</b> (~88 ngày)].</span></li><li><b>NAV Nộp/Rút (30/11/2026 - 22/12/2026):</b> Nộp <b>1.22 tỷ</b> / Rút <b>535.1 triệu</b> → <span class='pos'><b>Nộp ròng dương (+688.0 triệu)</b></span>. Diễn biến tuần: 30/11-04/12: -374.4 triệu | 07/12-11/12: 346.1 triệu | 14/12-22/12 (lệch LK): 716.3 triệu. (Nộp lớn: NGUYỄN TĂNG ĐÔNG (+1.22 tỷ); Rút lớn: Bùi Thiện Minh Trí (-349.9 triệu)).</li></ul></div><div class='growth-card'>  <div class='growth-hdr'>    <div><span class='growth-name'>NGUYỄN THANH VŨ</span>    <span class='rank'>AE 3258</span></div>    <div style='display:flex;gap:6px;align-items:center'><span class='g-badge badge-warn'>⚠️ 1 cảnh báo</span><span class='g-badge badge-neg'>Giảm mạnh</span></div>  </div>  <div class='growth-metrics'>    <span>GTGD tuần: <b>1.45 tỷ</b> (<b class='neg'>▼ 30.7%</b>)</span>    <span>Phí Net tuần: <b>3.2 triệu</b> (<b class='neg'>▼ 30.7%</b>)</span>    <span>NAV 3T: <b class='pos'>495.6 triệu</b></span>  </div>  <ul class='bul'><li><b>GTGD &amp; Phí Net:</b> GTGD tuần đạt <b>1.45 tỷ</b> (<span class='neg'>▼ 30.7%</span>, giảm 640.2 triệu so với mức 2.09 tỷ tuần trước); Phí Net đạt <b>3.2 triệu</b> (<span class='neg'>▼ 30.7%</span>, giảm 1.4 triệu so với 4.7 triệu). Chuỗi 3 tuần: 30/11-04/12: 1.13 tỷ → 07/12-11/12: 2.09 tỷ → 14/12-18/12: 1.45 tỷ (không thuộc diện giảm 3 tuần).</li><li><b>Đóng góp &amp; Hiệu quả phí:</b> Chiếm <b>4.5%</b> GTGD và <b>5.6%</b> Phí Net toàn team trong tuần; lũy kế tháng đạt <b>5.14 tỷ</b> GTGD (4.8% toàn team) và <b>11.5 triệu</b> Phí Net. Biên phí ròng tuần đạt <b>0.223%</b> (tuần trước: 0.223%).</li><li><b>TK Active:</b> Tuần này có <b>22 TK</b> giao dịch (TK lớn nhất chiếm <b>20.2%</b> GTGD — phân bổ tương đối đều). Chuỗi 3 tuần: 30/11-04/12: 11 → 07/12-11/12: 25 → 14/12-18/12: 22 TK.</li><li><b>Mở TK mới:</b> Tuần này <b>0 TK</b>, 3 tuần gần nhất <b>0 TK</b> (YTD: 21 TK). <span class='neg'><b>[⚠️ Cảnh báo ≥3 tuần chưa mở TK mới</b> — lần mở gần nhất ngày <b>04/11/2026</b> (~44 ngày)].</span></li><li><b>NAV Nộp/Rút (30/11/2026 - 22/12/2026):</b> Nộp <b>908.7 triệu</b> / Rút <b>413.1 triệu</b> → <span class='pos'><b>Nộp ròng dương (+495.6 triệu)</b></span>. (Chưa tách từng tuần trước đó, số liệu gộp chung cả giai đoạn). (Nộp lớn: Hồ An Đức (+515.7 triệu); Rút lớn: VÕ HOÀNG ĐẠI (-130.0 triệu)).</li></ul></div><div class='growth-card'>  <div class='growth-hdr'>    <div><span class='growth-name'>TRẦN THỊ TÔ NI</span>    <span class='rank'>AE 2342</span></div>    <div style='display:flex;gap:6px;align-items:center'><span class='g-badge badge-warn'>⚠️ 2 cảnh báo</span><span class='g-badge badge-neg'>Giảm mạnh</span></div>  </div>  <div class='growth-metrics'>    <span>GTGD tuần: <b>4.98 tỷ</b> (<b class='neg'>▼ 37.0%</b>)</span>    <span>Phí Net tuần: <b>7.0 triệu</b> (<b class='neg'>▼ 33.0%</b>)</span>    <span>NAV 3T: <b class='pos'>1.63 tỷ</b></span>  </div>  <ul class='bul'><li><b>GTGD &amp; Phí Net:</b> GTGD tuần đạt <b>4.98 tỷ</b> (<span class='neg'>▼ 37.0%</span>, giảm 2.93 tỷ so với mức 7.91 tỷ tuần trước); Phí Net đạt <b>7.0 triệu</b> (<span class='neg'>▼ 33.0%</span>, giảm 3.4 triệu so với 10.4 triệu). <span class='neg'><b>[⚠️ Cảnh báo GTGD giảm 3 tuần liên tiếp: 30/11-04/12: 9.75 tỷ → 07/12-11/12: 7.91 tỷ → 14/12-18/12: 4.98 tỷ, tổng giảm 48.9%]</b></span>.</li><li><b>Đóng góp &amp; Hiệu quả phí:</b> Chiếm <b>15.5%</b> GTGD và <b>12.1%</b> Phí Net toàn team trong tuần; lũy kế tháng đạt <b>25.49 tỷ</b> GTGD (23.7% toàn team) và <b>35.0 triệu</b> Phí Net. Biên phí ròng tuần đạt <b>0.139%</b> (tuần trước: 0.131%).</li><li><b>TK Active:</b> Tuần này có <b>22 TK</b> giao dịch (TK lớn nhất chiếm <b>77.6%</b> GTGD — tập trung cao). Chuỗi 3 tuần: 30/11-04/12: 13 → 07/12-11/12: 17 → 14/12-18/12: 22 TK.</li><li><b>Mở TK mới:</b> Tuần này <b>0 TK</b>, 3 tuần gần nhất <b>0 TK</b> (YTD: 52 TK). <span class='neg'><b>[⚠️ Cảnh báo ≥3 tuần chưa mở TK mới</b> — lần mở gần nhất ngày <b>16/08/2026</b> (~124 ngày)].</span></li><li><b>NAV Nộp/Rút (30/11/2026 - 22/12/2026):</b> Nộp <b>3.13 tỷ</b> / Rút <b>1.50 tỷ</b> → <span class='pos'><b>Nộp ròng dương (+1.63 tỷ)</b></span>. Diễn biến tuần: 30/11-04/12: -657.3 triệu | 07/12-11/12: -307.5 triệu | 14/12-22/12 (lệch LK): 2.60 tỷ. (Nộp lớn: Phan Thị Long (+1.71 tỷ); Rút lớn: Phạm Ngọc Tài (-300.0 triệu)).</li></ul></div></div>
+    <div class="sec">Nộp/rút ròng (theo Cash_Movement: 30/11/2026 - 22/12/2026)</div>
+    <div class="tbl-wrap"><table>
+      <thead><tr>
+        <th class="l">Mã</th><th class="l">Họ tên</th><th class="l">Khoảng thời gian</th>
+        <th>Tổng nộp</th><th>Tổng rút</th><th>Net (kỳ file)</th><th class="l">Cảnh báo</th>
+      </tr></thead>
+      <tbody id="tbody-nr"></tbody>
+    </table></div>
+    <div class="sec">Mở tài khoản mới (theo New_Account_Open.xlsx)</div>
+    <div class="tbl-wrap"><table>
+      <thead><tr>
+        <th class="l">Mã</th><th class="l">Họ tên</th>
+        <th>Tuần này</th><th>3 tuần gần nhất</th><th>Kỳ tháng</th><th>YTD</th>
+        <th class="l">Mở gần nhất</th><th class="l">Cảnh báo</th>
+      </tr></thead>
+      <tbody id="tbody-motk"></tbody>
+    </table></div>
+    <div class="sec">Danh sách nhân sự NCT20</div>
+    <div class="grid2">
+      <div>
+        <div class="lbl" style="font-weight:bold;color:#0C447C;margin-bottom:8px">Nhân viên chính thức (6)</div>
+        <div class="tbl-wrap"><table>
+          <thead><tr>
+            <th class="l">Mã AE</th><th class="l">Họ tên</th>
+          </tr></thead>
+          <tbody><tr><td class='l'>1193</td><td class='n'>PHẠM THÀNH DANH</td></tr><tr><td class='l'>1988</td><td class='n'>TRẦN ĐỨC MẠNH</td></tr><tr><td class='l'>2342</td><td class='n'>TRẦN THỊ TÔ NI</td></tr><tr><td class='l'>2581</td><td class='n'>NGUYỄN LÊ HUỲNH NHƯ</td></tr><tr><td class='l'>3117</td><td class='n'>LÊ NAM SƠN</td></tr><tr><td class='l'>3258</td><td class='n'>NGUYỄN THANH VŨ</td></tr></tbody>
+        </table></div>
+      </div>
+      <div>
+        <div class="lbl" style="font-weight:bold;color:#64748b;margin-bottom:8px">Intern / Học việc (13)</div>
+        <div class="tbl-wrap"><table>
+          <thead><tr>
+            <th class="l">Họ tên</th><th class="l">Phân loại</th>
+          </tr></thead>
+          <tbody><tr><td class='n'>NGUYỄN THỊ XUÂN QUỲNH</td><td class='l' style='color:#64748b'>Intern (QUYNHNTX)</td></tr><tr><td class='n'>TRƯƠNG NGÔ TẤN ĐẠT</td><td class='l' style='color:#64748b'>Intern (DATTNT)</td></tr><tr><td class='n'>HỨA NGUYỄN MINH TIẾN</td><td class='l' style='color:#64748b'>Intern (TIENHNM)</td></tr><tr><td class='n'>TRẦN THỊ KHÁNH VÂN</td><td class='l' style='color:#64748b'>Intern (VANTTK)</td></tr><tr><td class='n'>HỒ PHÚC TƯỜNG VÂN</td><td class='l' style='color:#64748b'>Intern (VANHPT)</td></tr><tr><td class='n'>PHẠM THANH NGÂN</td><td class='l' style='color:#64748b'>Intern (NGANPT)</td></tr><tr><td class='n'>LÊ ĐINH Ý NHI</td><td class='l' style='color:#64748b'>Intern (NHILDY)</td></tr><tr><td class='n'>PHẠM KHÁNH BẢO</td><td class='l' style='color:#64748b'>Intern (BAOPK)</td></tr><tr><td class='n'>TRẦN PHAN THIÊN ÂN</td><td class='l' style='color:#64748b'>Intern (ANTPT)</td></tr><tr><td class='n'>HUỲNH KIM MỸ</td><td class='l' style='color:#64748b'>Intern (MYHK)</td></tr><tr><td class='n'>NGUYỄN LÊ PHƯƠNG VY</td><td class='l' style='color:#64748b'>Intern (VYNLP)</td></tr><tr><td class='n'>HỒ NHƯ THỦY</td><td class='l' style='color:#64748b'>Intern (THUYHN)</td></tr><tr><td class='n'>BÙI THỊ NGỌC THỦY</td><td class='l' style='color:#64748b'>Intern (THUYBTN)</td></tr></tbody>
+        </table></div>
+      </div>
+    </div>
+    <div class="sec">Doanh số tháng của Intern</div>
+    <div class="tbl-wrap"><table style="max-width:640px">
+      <thead><tr>
+        <th class="l">Tên Intern</th><th class="l">Mã</th><th>Số KH quản lý</th><th>Số KH giao dịch</th><th>Phí Net (tháng này)</th>
+      </tr></thead>
+      <tbody><tr><td class='n'>NGUYỄN THỊ XUÂN QUỲNH</td><td class='l' style='color:#64748b'>QUYNHNTX</td><td class='num'>202</td><td class='num'>3</td><td class='num'>1,501,381</td></tr><tr><td class='n'>TRƯƠNG NGÔ TẤN ĐẠT</td><td class='l' style='color:#64748b'>DATTNT</td><td class='num'>102</td><td class='num'>10</td><td class='num'>1,028,067</td></tr><tr><td class='n'>HỨA NGUYỄN MINH TIẾN</td><td class='l' style='color:#64748b'>TIENHNM</td><td class='num'>36</td><td class='num'>3</td><td class='num'>611,594</td></tr><tr><td class='n'>LINHKTT</td><td class='l' style='color:#64748b'>LINHKTT</td><td class='num'>71</td><td class='num'>0</td><td class='num'>0</td></tr><tr><td class='n'>BÙI THỊ NGỌC THỦY</td><td class='l' style='color:#64748b'>THUYBTN</td><td class='num'>3</td><td class='num'>0</td><td class='num'>0</td></tr><tr class='total'><td class='l'>TỔNG CỘNG</td><td></td><td class='num'>414</td><td class='num'>16</td><td class='num'>3,141,043</td></tr></tbody>
+    </table></div>
+    <div class="sec">Nhận xét thành viên từ QuickNote — theo FULL NAME</div>
+    <div class="notes" id="notes"></div>
+    <div class="sec">Tài khoản tuần chưa map được AE ID</div><div class="tbl-wrap"><table style="max-width:400px"><thead><tr><th class="l">Số tài khoản</th></tr></thead><tbody><tr><td>G853656</td></tr></tbody></table></div>
+    <div class="sec">Nguồn file đã đọc</div>
+    <div class="tbl-wrap"><table class="src"><tbody><tr><td>Tuần hiện tại</td><td>2026.12.14-2026.12.18.xlsx</td></tr><tr><td>Tuần trước</td><td>2026.12.07-2026.12.11.xlsx</td></tr><tr><td>Tháng detail</td><td>2026-12.xlsx</td></tr><tr><td>Market value</td><td>Market-Transaction-Value.xlsx</td></tr><tr><td>All Clients</td><td>All_Clients_Nct20.xlsx</td></tr><tr><td>Broker List</td><td>Broker_List_Nct20.xlsx</td></tr><tr><td>Intern List</td><td>Intern_List.xlsx</td></tr><tr><td>Quick Note</td><td>Nct20-Quick-Note.xlsx</td></tr><tr><td>New Account</td><td>New_Account_Open.xlsx</td></tr></tbody></table></div>
+  </div>
+  <div class="footer">Báo cáo tổng hợp tự động | Team NCT20 – Chi nhánh Nguyễn Công Trứ | 18/12/2026</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const DATA={"nameMap": {"1193": "PHẠM THÀNH DANH", "1988": "TRẦN ĐỨC MẠNH", "2342": "TRẦN THỊ TÔ NI", "2581": "NGUYỄN LÊ HUỲNH NHƯ", "3117": "LÊ NAM SƠN", "3258": "NGUYỄN THANH VŨ"}, "tuanNay": {"1193": {"gtgd": 11463311700.0, "phi_net": 16515097.0}, "1988": {"gtgd": 969912650.0, "phi_net": 2107782.0}, "2342": {"gtgd": 4984129860.0, "phi_net": 6950649.0}, "2581": {"gtgd": 12482877800.0, "phi_net": 27476728.0}, "3117": {"gtgd": 860239070.0, "phi_net": 1101168.0}, "3258": {"gtgd": 1445437000.0, "phi_net": 3223332.0}}, "tuanTruoc": {"1193": {"gtgd": 8077633650.0, "phi_net": 16080361.0}, "1988": {"gtgd": 1031424000.0, "phi_net": 2199916.0}, "2342": {"gtgd": 7914032000.0, "phi_net": 10372553.0}, "2581": {"gtgd": 5321480000.0, "phi_net": 11844786.0}, "3117": {"gtgd": 614691450.0, "phi_net": 804835.0}, "3258": {"gtgd": 2085608600.0, "phi_net": 4650914.0}}, "luyKe": {"1193": {"gtgd": 45721275250.0, "phi_net": 76216978.6825, "ytd_gtgd": 942253470620.0}, "1988": {"gtgd": 3904023350.0, "phi_net": 8515173.6955, "ytd_gtgd": 164822358400.0}, "2342": {"gtgd": 25485342560.0, "phi_net": 34998173.5088, "ytd_gtgd": 366328557260.0}, "2581": {"gtgd": 24228191250.0, "phi_net": 53185562.3625, "ytd_gtgd": 281458401020.0}, "3117": {"gtgd": 3106598530.0, "phi_net": 3973025.3969, "ytd_gtgd": 41728738120.0}, "3258": {"gtgd": 5141780300.0, "phi_net": 11466252.319, "ytd_gtgd": 25853595480.0}}, "nopRut": {"1193": {"nop": 2353465000.0, "rut": 4755013768.0, "net": -2401548768.0, "period": "30/11/2026 - 22/12/2026"}, "1988": {"nop": 1223120000.0, "rut": 535145000.0, "net": 687975000.0, "period": "30/11/2026 - 22/12/2026"}, "2342": {"nop": 3133458966.0, "rut": 1500358705.0, "net": 1633100261.0, "period": "30/11/2026 - 22/12/2026"}, "2581": {"nop": 2501224797.0, "rut": 6390930000.0, "net": -3889705203.0, "period": "30/11/2026 - 22/12/2026"}, "3117": {"nop": 604650000.0, "rut": 448500000.0, "net": 156150000.0, "period": "30/11/2026 - 22/12/2026"}, "3258": {"nop": 908685282.0, "rut": 413057689.0, "net": 495627593.0, "period": "30/11/2026 - 22/12/2026"}}, "moTK": {"1193": 0, "1988": 0, "2342": 0, "2581": 0, "3117": 1, "3258": 0}, "moTKDet": {"1193": {"w": 0, "w3": 0, "m": 2, "ytd": 96, "last": "27/11/2026", "warn": true}, "1988": {"w": 0, "w3": 0, "m": 0, "ytd": 14, "last": "21/09/2026", "warn": true}, "2342": {"w": 0, "w3": 0, "m": 0, "ytd": 52, "last": "16/08/2026", "warn": true}, "2581": {"w": 0, "w3": 0, "m": 0, "ytd": 16, "last": "07/08/2026", "warn": true}, "3117": {"w": 1, "w3": 1, "m": 1, "ytd": 14, "last": "14/12/2026", "warn": false}, "3258": {"w": 0, "w3": 0, "m": 0, "ytd": 21, "last": "04/11/2026", "warn": true}}, "nvList": ["1193", "1988", "2342", "2581", "3117", "3258"], "byLK": ["1193", "2342", "2581", "3258", "1988", "3117"], "byPhi": ["1193", "2581", "2342", "3258", "1988", "3117"], "nrSorted": ["2342", "1988", "3258", "3117", "1193", "2581"], "notes": [{"ma": "1193", "ae_id_text": "1193", "ten": "Pham Thanh Danh", "full_name": "Pham Thanh Danh", "pro": ["Hướng dẫn 2 bạn mới làm video", "Livestram có tăng mắt xem", "Trading tốt, đúng nhịp thị trường"], "con": ["Chưa có thêm KH tiềm năng", "live chưa đều", "Chưa theo sát 2 bạn mới"], "plan": ["Tìm thêm 2 KHTN", "Đi gặp 1 broker trên thị trường"]}, {"ma": "1988", "ae_id_text": "1988", "ten": "Tran Duc Manh", "full_name": "Tran Duc Manh", "pro": ["Phí net tăng nhẹ"], "con": ["Phí tiếp tục ở vùng rất thấp"], "plan": ["Active lại tất cả KH 2 tháng không giao dịch", "Gia tăng phí net", "Tăng NAV trở lại"]}, {"ma": "2342", "ae_id_text": "2342", "ten": "Tran Thi To Ni", "full_name": "Tran Thi To Ni", "pro": ["Cập nhật thị trường thường xuyên cho KH", "Tương tác với KHTN và KHHH nhiều hơn khi TT chỉnh"], "con": ["NAV thấp", "Chưa livestream lại"], "plan": ["Gia tăng KH vào room", "Tiếp tục livestream đều đặn", "Viết bài và đăng clip tiktok"]}, {"ma": "2581", "ae_id_text": "2581", "ten": "Nguyen Le Huynh Nhu", "full_name": "Nguyen Le Huynh Nhu", "pro": ["Duy trì tư vấn KH", "Khuyến nghị KH giao dịch"], "con": ["GTGD giảm", "KH rút tiền", "Không có NAV mới"], "plan": ["Tiếp tục duy trì active lại KH cũ", "Duy trì nói chuyện với KH trong phiên", "Gặp KH 1-2 buổi trong tuần"]}, {"ma": "", "ae_id_text": "", "ten": "Trương Ngô Tấn Đạt", "full_name": "Trương Ngô Tấn Đạt", "pro": ["Kênh mới đã được 1296 followes", "Room cộng đồng được 150 người", "Có nhiều báo cáo phân tích để thu hút người xem"], "con": ["Kênh đang bị hạn chế đề xuất và bị đình chỉ live 7 ngày", "Còn khá ít so với kỳ vọng", "tuần này không làm được báo cáo"], "plan": ["cố gắng tạo thêm sự tương tác cho người xem trong phiên live", "Phát triển kỹ năng tư vấn để thu hút nhiều KH vào room hơn.", "cố gắng phân tích báo cáo 1 bài/tuần và nâng cao độ sâu của phân tích"]}, {"ma": "", "ae_id_text": "", "ten": "Nguyen Thi Xuan Quynh", "full_name": "Nguyen Thi Xuan Quynh", "pro": ["bắt đầu telesale 150 cuộc/ngày", "kết nối được KHTN từ telesale"], "con": ["chưa có thêm KH mới", "chưa chốt sale được KHTN"], "plan": ["Tìm kiếm thêm KH", "Livestream đều đặn", "chốt sale KHTN"]}, {"ma": "3117", "ae_id_text": "3117", "ten": "Le Nam Son", "full_name": "Le Nam Son", "pro": ["Có thêm được kiến thức về PTKT VÀ PTCB", "Đạt 15 khách hàng giao dịch"], "con": ["Cần thêm NAV nhiều hơn", "Kiếm thêm KHTN", "Chưa nắm nhiều về thông tin cơ bản của cp"], "plan": ["Cố gắng tiếp cận nhiều KHTN hơn nữa", "Cải thiện vấn đề chốt KH", "Tập phân tích thêm về thị trường", "Telesale nhiều hơn"]}, {"ma": "", "ae_id_text": "", "ten": "Khuat Thi Thuy Linh", "full_name": "Khuat Thi Thuy Linh", "pro": ["telesale đều hơn"], "con": ["chưa khai thác được nhiều thông tin khách hàng TN qua telesale"], "plan": ["Kết nối 5 khách hàng 1 tuần"]}, {"ma": "", "ae_id_text": "", "ten": "Hua Nguyen Minh Tien", "full_name": "Hua Nguyen Minh Tien", "pro": ["Cập nhật thêm kiến thức về PTKT"], "con": ["Chưa có KHTN mới", "KH không giao dịch, KH không nghe lời tư vấn", "Kênh Tiktok bị cấm Live (25/09)"], "plan": ["Live Tiktok nhiều hơn", "Live nhiều để có lượng KHTN", "Xây kênh"]}, {"ma": "3258", "ae_id_text": "3258", "ten": "Nguyen Thanh Vu", "full_name": "Nguyen Thanh Vu", "pro": ["KH tin tưởng"], "con": ["Chưa chốt được nhiều KH", "Phí giảm mạnh", "Kênh mới chưa có nhiều follow"], "plan": ["Cố gắng khai thác thêm KH", "phát triển thêm mắt xem", "Cố gắng tăng thêm Phí giao dịch", "Phát triển kênh tiktok phụ lên 1000 Follow trong tháng 6"]}, {"ma": "", "ae_id_text": "", "ten": "Bui Thi Ngoc Thuy", "full_name": "Bui Thi Ngoc Thuy", "pro": ["Trading tốt, tự học tốt, có kế hoạch bài bản", "Luôn giữ được tinh thần vui vẻ mặc dù thị trường quá nhiều biến động"], "con": ["Làm việc lan man"], "plan": ["Trong 1 -2 tháng master phân tích kĩ thuật, sau đó hướng đến đọc phân tích cơ bản - vĩ mô ngành, mỗi tuần 1 ngành, làm tư liệu nói trên live", "Tìm kiếm 2 khách hàng tiềm năng, kéo ID của khách về. Tiếp cận qua các kênh Online (Livestream Tiktok, facebook), Truyền thống (zalo, telesale, tương lai có thể thử lại email marketing)"]}, {"ma": "", "ae_id_text": "", "ten": "TRƯƠNG HOÀNG LONG", "full_name": "TRƯƠNG HOÀNG LONG", "pro": ["Mới tham gia"], "con": [], "plan": []}, {"ma": "", "ae_id_text": "", "ten": "PHẠM THANH NGÂN", "full_name": "PHẠM THANH NGÂN", "pro": ["Mới tham gia"], "con": [], "plan": []}, {"ma": "", "ae_id_text": "", "ten": "HỒ PHÚC TƯỜNG VÂN", "full_name": "HỒ PHÚC TƯỜNG VÂN", "pro": ["Mới tham gia"], "con": [], "plan": []}, {"ma": "", "ae_id_text": "", "ten": "TRẦN THỊ KHÁNH VÂN", "full_name": "TRẦN THỊ KHÁNH VÂN", "pro": ["Mới tham gia"], "con": [], "plan": []}], "hasStaffSales": true};
+const nameMap=DATA.nameMap,tuanNay=DATA.tuanNay,tuanTruoc=DATA.tuanTruoc,luyKe=DATA.luyKe,nopRut=DATA.nopRut,moTK=DATA.moTK,moTKDet=DATA.moTKDet||{};
+const nvList=DATA.nvList,byLK=DATA.byLK,byPhi=DATA.byPhi,nrSorted=DATA.nrSorted;
+const fty=v=>(Number(v||0)/1e9).toFixed(1);
+const fty2=v=>(Number(v||0)/1e9).toFixed(2);
+const ftr=v=>(Number(v||0)/1e6).toFixed(1);
+const pct=(a,b)=>b?((a-b)/b*100):0;
+new Chart(document.getElementById('cGTGD'),{type:'bar',data:{labels:byLK.map(m=>nameMap[m]||m),datasets:[{label:'Tuần này',data:byLK.map(m=>(tuanNay[m]?.gtgd||0)/1e9),backgroundColor:'#0C447C'},{label:'Tuần trước',data:byLK.map(m=>(tuanTruoc[m]?.gtgd||0)/1e9),backgroundColor:'#d6d3c8'},{label:'Lũy kế',data:byLK.map(m=>(luyKe[m]?.gtgd||0)/1e9),backgroundColor:'#378ADD'}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom'}},scales:{y:{ticks:{callback:v=>v+' tỷ'}}}}});
+new Chart(document.getElementById('cPhiNet'),{type:'bar',data:{labels:byPhi.map(m=>nameMap[m]||m),datasets:[{label:'Phí net tuần',data:byPhi.map(m=>(tuanNay[m]?.phi_net||0)/1e6),backgroundColor:'#2e7d52'},{label:'Phí net LK',data:byPhi.map(m=>(luyKe[m]?.phi_net||0)/1e6),backgroundColor:'#138a61'}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom'}},scales:{y:{ticks:{callback:v=>v+' tr'}}}}});
+const tbody=document.getElementById('tbody-main');
+let tTN=0,tTT=0,tPN=0,tLK=0,tPLK=0,tYTD=0;
+byLK.forEach(m=>{
+  const tn=tuanNay[m]?.gtgd||0,tt=tuanTruoc[m]?.gtgd||0,pn=tuanNay[m]?.phi_net||0;
+  const lk=luyKe[m]?.gtgd||0,plk=luyKe[m]?.phi_net||0,ytd=luyKe[m]?.ytd_gtgd||0;
+  tTN+=tn;tTT+=tt;tPN+=pn;tLK+=lk;tPLK+=plk;tYTD+=ytd;
+  const ch=pct(tn,tt),cls=ch>=0?'pos':'neg',ar=ch>=0?'▲':'▼';
+  tbody.innerHTML+=`<tr><td class='l'>${m}</td><td class='n'>${nameMap[m]||m}</td><td>${fty(tn)} tỷ</td><td class='${cls}'>${ar} ${Math.abs(ch).toFixed(0)}%</td><td>${ftr(pn)} tr</td><td>${fty(lk)} tỷ</td><td>${ftr(plk)} tr</td><td>${ytd?fty(ytd)+' tỷ':'—'}</td></tr>`;
+});
+const chT=pct(tTN,tTT);
+tbody.innerHTML+=`<tr class='total'><td class='l' colspan='2'>TỔNG</td><td>${fty(tTN)} tỷ</td><td class='${chT>=0?"pos":"neg"}'>${chT>=0?'▲':'▼'} ${Math.abs(chT).toFixed(0)}%</td><td>${ftr(tPN)} tr</td><td>${fty(tLK)} tỷ</td><td>${ftr(tPLK)} tr</td><td>${tYTD?fty(tYTD)+' tỷ':'—'}</td></tr>`;
+const tbNR=document.getElementById('tbody-nr');let sNop=0,sRut=0;
+nrSorted.forEach(m=>{
+  const d=nopRut[m]||{nop:0,rut:0,net:0,period:''};sNop+=d.nop||0;sRut+=d.rut||0;
+  const netV=d.net||0;
+  const st=(d.nop<=0)?'<span class="g-badge badge-neg">0 nộp</span>':(netV<=-1e9?'<span class="g-badge badge-neg">Rút ròng mạnh</span>':(netV>=0?'<span class="g-badge badge-pos">Dương</span>':'<span class="g-badge badge-warn">Âm nhẹ</span>'));
+  tbNR.innerHTML+=`<tr><td class='l'>${m}</td><td class='n'>${nameMap[m]||m}</td><td class='l' style='color:#64748b'>${d.period||'—'}</td><td>${fty2(d.nop)} tỷ</td><td>${fty2(d.rut)} tỷ</td><td class='${netV>=0?"pos":"neg"}'>${fty2(netV)} tỷ</td><td class='l'>${st}</td></tr>`;
+});
+tbNR.innerHTML+=`<tr class='total'><td class='l' colspan='3'>TỔNG</td><td>${fty2(sNop)} tỷ</td><td>${fty2(sRut)} tỷ</td><td>${fty2(sNop-sRut)} tỷ</td><td></td></tr>`;
+const tbMT=document.getElementById('tbody-motk');
+let sW=0,sW3=0,sM=0,sYTD=0;
+nvList.map(m=>[m,moTKDet[m]||{w:moTK[m]||0,w3:0,m:0,ytd:0,last:'',warn:true}]).sort((a,b)=>b[1].w-a[1].w||b[1].w3-a[1].w3||b[1].ytd-a[1].ytd).forEach(([m,d])=>{
+  sW+=d.w||0;sW3+=d.w3||0;sM+=d.m||0;sYTD+=d.ytd||0;
+  const st=d.warn?'<span class="g-badge badge-neg">⚠️ ≥3 tuần chưa mở</span>':'<span class="g-badge badge-pos">✅ Đạt</span>';
+  tbMT.innerHTML+=`<tr><td class='l'>${m}</td><td class='n'>${nameMap[m]||m}</td><td>${d.w||'—'}</td><td>${d.w3||'—'}</td><td>${d.m||'—'}</td><td>${d.ytd||'—'}</td><td class='l'>${d.last||'—'}</td><td class='l'>${st}</td></tr>`;
+});
+tbMT.innerHTML+=`<tr class='total'><td class='l' colspan='2'>TỔNG</td><td>${sW}</td><td>${sW3}</td><td>${sM}</td><td>${sYTD}</td><td></td><td></td></tr>`;
+const rank={};byLK.forEach((m,i)=>rank[m]=i+1);
+const notesEl=document.getElementById('notes');
+if(notesEl){
+  DATA.notes.forEach((p,idx)=>{
+    const card=document.createElement('div');card.className='note-card';
+    const pro=(p.pro||[]).map(x=>`<li>${x}</li>`).join('')||'<li>—</li>';
+    const con=(p.con||[]).map(x=>`<li>${x}</li>`).join('')||'<li>—</li>';
+    const plan=(p.plan||[]).map(x=>`<li>${x}</li>`).join('')||'<li>—</li>';
+    const name=p.full_name||p.ten||p.ma||('Thành viên '+(idx+1));
+    const tag=p.ma?(rank[p.ma]?`AE ${p.ma} · #${rank[p.ma]} lũy kế`:`AE ${p.ma}`):'Intern / chưa có AE ID';
+    const r=`<span class='rank'>${tag}</span>`;
+    card.innerHTML=`<div class='note-h' onclick="const b=this.nextElementSibling;b.style.display=b.style.display==='none'?'block':'none'">`+`<div class='note-name'>${name} ${r}</div><div>▼</div></div>`+`<div class='note-body'><div class='note-cols'>`+`<div><div class='note-lbl pro'>Ưu điểm</div><ul class='bul'>${pro}</ul></div>`+`<div><div class='note-lbl con'>Nhược điểm</div><ul class='bul'>${con}</ul></div>`+`<div><div class='note-lbl plan'>Mục tiêu / hành động</div><ul class='bul'>${plan}</ul></div>`+`</div></div>`;
+    notesEl.appendChild(card);
+  });
+}
+
+</script>
+</body>
+</html>
